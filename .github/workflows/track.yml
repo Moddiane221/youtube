@@ -1,0 +1,67 @@
+name: YouTube Views Tracker
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tracker-sync
+  cancel-in-progress: false
+
+jobs:
+  track:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout latest commit
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Run Tracker Engine
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          cp channels.txt /tmp/ch_before.txt || true
+          python3 run.py
+          if ! cmp -s channels.txt /tmp/ch_before.txt; then
+            echo "HANDLE_RESOLVED=1" >> "$GITHUB_ENV"
+          fi
+
+      - name: Commit and Push Updated Data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          cp data.json /tmp/data_new.json
+          cp state.json.gz /tmp/state_new.json.gz
+          cp README.md /tmp/README_new.md
+          if [ "${HANDLE_RESOLVED:-0}" = "1" ]; then
+            cp channels.txt /tmp/ch_resolved.txt
+            cp groups.json /tmp/gr_resolved.json || true
+          fi
+
+          git fetch origin main --depth=1
+          git reset --hard origin/main
+
+          cp /tmp/data_new.json data.json
+          cp /tmp/state_new.json.gz state.json.gz
+          cp /tmp/README_new.md README.md
+          if [ "${HANDLE_RESOLVED:-0}" = "1" ]; then
+            cp /tmp/ch_resolved.txt channels.txt
+            [ -f /tmp/gr_resolved.json ] && cp /tmp/gr_resolved.json groups.json
+          fi
+
+          git add data.json state.json.gz README.md channels.txt groups.json .nojekyll 2>/dev/null || git add data.json state.json.gz README.md
+          if ! git diff --staged --quiet; then
+            git commit -m "Auto update views"
+            git push origin main
+            echo "Nouvelles données envoyées !"
+          else
+            echo "Aucun changement de données."
+          fi
