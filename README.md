@@ -1,24 +1,24 @@
 # 📊 YouTube Public Views Radar (Multi-Channel Tracker)
-*Mise à jour automatique : `2026-12-27 20:05:26 UTC`*
+*Mise à jour automatique : `2026-12-27 23:56:16 UTC`*
 
 | Top | Chaîne | État | Vues 60 min | Vues 24H | Vues 48H | Tendance 12H | 7 jours | Vues totales | Abonnés |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| #1 | [**Đường Xưa theo Thầy**](https://www.youtube.com/channel/UCa25HQwhQLumaCep7PVkx5g) | ⚡ Ancienne relancée | `+1 191` | **+50 565** | `+121 301` | `▆▅▅▅▇▇█▅▃▃▃▃` | +413 384 | 12 206 655 | 9 400 |
-| #2 | [**Wild Catch & Trail**](https://www.youtube.com/channel/UCRzhw0ulkm5XuW5uNQMM2PQ) | ✅ Active | `+7` | **+145** | `+284` | `▄▆▆▇▅▅▆▅███▇` | +1 165 | 335 283 | 294 |
-| #3 | [**AgriTech Dynamics**](https://www.youtube.com/channel/UCnmUeWX_Gx7RK1lmy5W7J6w) | ✅ Active | `+14` | **+124** | `+153` | `▂▂▃▃▃▃▃▅▆█▇▇` | +1 737 | 7 878 | 6 |
-| #4 | [**CampVenture**](https://www.youtube.com/channel/UCToE_a0UZsTCM5ZyNaoU_nw) | ✅ Active | `+2` | **+89** | `+194` | `███▆██▆▆▂▄▂▄` | +791 | 5 723 | 26 |
-| #5 | [**Brine & Ember**](https://www.youtube.com/channel/UCXnL2hyzYgWEBdWr8qqeS7Q) | ✅ Active | `+3` | **+34** | `+65` | `▂ ▂▆▂▂▂▄▆▄█▆` | +758 | 28 249 | 38 |
-| #6 | [**AgriTech Motion**](https://www.youtube.com/channel/UCF2UJ6uirIq47rH6S77ftWQ) | ✅ Active | `+2` | **+21** | `+71` | ` ▃ ▃  ▃▃▃█▃▅` | +332 | 17 417 | 31 |
-| #7 | [**Alche Line - Modern Food Factory**](https://www.youtube.com/channel/UCFyOKiPtDcV_vIM1aRTpyrg) | ✅ Active | `+1` | **+13** | `+15` | ` ▄ ▄  ▄▄▄██▄` | +52 | 2 354 | 3 |
-| #8 | [**Alpine Hearth & Homestead**](https://www.youtube.com/channel/UCpmvBrRdyWa8ywJMGo10XYA) | ✅ Active | `0` | **+10** | `+24` | `   ▄     █  ` | +280 | 3 990 | 17 |
-| #9 | [**SmartHarvest Zen**](https://www.youtube.com/channel/UCtBte-sQx_pRi_ijYuF93Mw) | ✅ Active | `0` | **+5** | `+5` | `        ███ ` | +29 | 479 | 1 |
-| #10 | [**Agri Mega Factory**](https://www.youtube.com/channel/UCi0fEISsgcmx8skOXsdHmCw) | ✅ Active | `0` | **+3** | `+3` | `            ` | +11 | 5 075 | 10 |
-| #11 | [**Radar Discover**](https://www.youtube.com/channel/UC9BJeEeUA3tkrgMFE3Ak3dw) | ✅ Active | `0` | **+2** | `+8` | `            ` | +37 | 14 799 | 671 |
-| #12 | [**Smart Farm Daily**](https://www.youtube.com/channel/UCk0bYdVq1gHzK0uUWUe6VGA) | ✅ Active | `0` | **+1** | `+2` | `            ` | +8 | 1 018 | 2 080 |
-| #13 | [**Island Catch & Cook**](https://www.youtube.com/channel/UCpATlgPp8ufAVeN2ujL-KOQ) | ✅ Active | `0` | **+1** | `+1` | `            ` | +5 | 526 | 3 460 |
-| #14 | [**Terra Yield Farms**](https://www.youtube.com/channel/UC9pq56YPKNM9A1rrYNLODdw) | ✅ Active | `0` | **+1** | `+3` | `            ` | +7 | 19 | 0 |
-| #15 | [**AgriPulse: Modern Farming & Technology**](https://www.youtube.com/channel/UC87W7somcs5Di6Fz9Q8k0MQ) | ✅ Active | `0` | **+1** | `+1` | `   █        ` | +2 | 5 | 0 |
-| #16 | [**Stormbound Stilt Hut**](https://www.youtube.com/channel/UCiCD189sAuEUfV6_rwWDDFw) | ✅ Active | `0` | **+1** | `+1` | `            ` | +9 | 1 373 | 0 |
+| #1 | [**Đường Xưa theo Thầy**](https://www.youtube.com/channel/UCa25HQwhQLumaCep7PVkx5g) | ⚡ Ancienne relancée | `+1 033` | **+49 120** | `+120 905` | `▇█▇▆▃▃▃▃   ▃` | +396 299 | 12 208 908 | 9 400 |
+| #2 | [**AgriTech Dynamics**](https://www.youtube.com/channel/UCnmUeWX_Gx7RK1lmy5W7J6w) | ⚡ Ancienne relancée | `+13` | **+166** | `+189` | `▃▃▃▄██▇▇▇▇▇▇` | +1 787 | 7 928 | 6 |
+| #3 | [**Wild Catch & Trail**](https://www.youtube.com/channel/UCRzhw0ulkm5XuW5uNQMM2PQ) | ✅ Active | `+7` | **+146** | `+283` | `█▅▇▄██▇█▆▆█▇` | +1 191 | 335 309 | 294 |
+| #4 | [**CampVenture**](https://www.youtube.com/channel/UCToE_a0UZsTCM5ZyNaoU_nw) | ✅ Active | `+7` | **+105** | `+194` | `▃▄▃▃ ▂ ▂▅▅█▅` | +821 | 5 753 | 26 |
+| #5 | [**Brine & Ember**](https://www.youtube.com/channel/UCXnL2hyzYgWEBdWr8qqeS7Q) | ✅ Active | `+3` | **+40** | `+71` | `▆▂ ▆▄▆▆█▄▄▆▆` | +768 | 28 259 | 38 |
+| #6 | [**AgriTech Motion**](https://www.youtube.com/channel/UCF2UJ6uirIq47rH6S77ftWQ) | ✅ Active | `+2` | **+18** | `+63` | `▃ ▃▃▃█▃▅▃▃▅▅` | +338 | 17 423 | 31 |
+| #7 | [**Alche Line - Modern Food Factory**](https://www.youtube.com/channel/UCFyOKiPtDcV_vIM1aRTpyrg) | ✅ Active | `0` | **+11** | `+15` | `▄ ▄▄▄█▄█    ` | +52 | 2 354 | 3 |
+| #8 | [**Alpine Hearth & Homestead**](https://www.youtube.com/channel/UCpmvBrRdyWa8ywJMGo10XYA) | ✅ Active | `0` | **+8** | `+22` | `▄    █    ▄ ` | +281 | 3 991 | 17 |
+| #9 | [**SmartHarvest Zen**](https://www.youtube.com/channel/UCtBte-sQx_pRi_ijYuF93Mw) | ✅ Active | `0` | **+4** | `+5` | `    ██ █    ` | +29 | 479 | 1 |
+| #10 | [**Agri Mega Factory**](https://www.youtube.com/channel/UCi0fEISsgcmx8skOXsdHmCw) | ✅ Active | `0` | **+2** | `+3` | `            ` | +11 | 5 075 | 10 |
+| #11 | [**Radar Discover**](https://www.youtube.com/channel/UC9BJeEeUA3tkrgMFE3Ak3dw) | ✅ Active | `0` | **+1** | `+8` | `            ` | +37 | 14 799 | 671 |
+| #12 | [**Island Catch & Cook**](https://www.youtube.com/channel/UCpATlgPp8ufAVeN2ujL-KOQ) | ✅ Active | `0` | **+1** | `+1` | `            ` | +5 | 526 | 3 460 |
+| #13 | [**Terra Yield Farms**](https://www.youtube.com/channel/UC9pq56YPKNM9A1rrYNLODdw) | ✅ Active | `0` | **+1** | `+3` | `            ` | +7 | 19 | 0 |
+| #14 | [**AgriPulse: Modern Farming & Technology**](https://www.youtube.com/channel/UC87W7somcs5Di6Fz9Q8k0MQ) | ✅ Active | `0` | **+1** | `+1` | `█           ` | +2 | 5 | 0 |
+| #15 | [**Stormbound Stilt Hut**](https://www.youtube.com/channel/UCiCD189sAuEUfV6_rwWDDFw) | ✅ Active | `0` | **+1** | `+1` | `            ` | +9 | 1 373 | 0 |
+| #16 | [**Smart Farm Daily**](https://www.youtube.com/channel/UCk0bYdVq1gHzK0uUWUe6VGA) | ✅ Active | `0` | 0 | `+2` | `            ` | +8 | 1 018 | 2 080 |
 | #17 | [**Tide & Ember Wild**](https://www.youtube.com/channel/UCADLfkceY2OhdUffWdzwPEQ) | ✅ Active | `0` | 0 | `0` | `            ` | +1 | 324 | 0 |
 | #18 | [**Modern Harvest Tech**](https://www.youtube.com/channel/UCLva4CURvrEPsDOhzbA6XvQ) | ✅ Active | `0` | 0 | `0` | `            ` | +1 | 37 | 4 070 |
 | #19 | [**Linen & Lavender**](https://www.youtube.com/channel/UCPnX7ZmGfV__AnhIGEdX7QQ) | ✅ Active | `0` | 0 | `0` | `            ` | +0 | 30 | 5 860 |
